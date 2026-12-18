@@ -1,0 +1,12 @@
+{
+  "userId": "u_5da8dfd6cca4e6fd",
+  "projectId": "new-project-01-01ae4c50",
+  "name": "New-Project-01",
+  "board": {
+    "fqbn": "esp32:esp32:esp32s3"
+  },
+  "selections": null,
+  "serial": null,
+  "createdAt": "2026-12-18T07:34:12.110Z",
+  "updatedAt": "2026-12-18T07:34:12.110Z"
+}
